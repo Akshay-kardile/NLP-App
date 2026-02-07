@@ -34,7 +34,7 @@ project/
 How to Run
 Clone the repository
 
-git clone https://github.com/your-username/nlp-app.git
+git clone https://github.com/Akshay-Kardile/nlp-app.git
 cd nlp-app
 
 
